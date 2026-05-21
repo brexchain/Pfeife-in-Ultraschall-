@@ -1,0 +1,8 @@
+{
+  "name": "Dog whistle simple",
+  "description": "Eine einfache, kontrastreiche Hundepfeifen-App mit anpassbarer Spieldauer, Dauer-Modus und speziellen Ultrahochfrequenz-Melodien für das Hundetraining.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
